@@ -26,3 +26,7 @@ How it fits together:
 flatpak install --user -y flathub dev.geopjr.Turntable
 ./install.sh
 ```
+
+## License
+
+GPL-2.0. See [LICENSE](LICENSE).
