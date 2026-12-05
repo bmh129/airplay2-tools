@@ -1,0 +1,11 @@
+[Desktop Entry]
+# shairport-sync's MPRIS interface reports DesktopEntry=shairport-sync, so
+# GNOME Shell launches this file when the AirPlay media card is clicked.
+# Name and Icon also become the media card's header.
+Type=Application
+Name=AirPlay
+Comment=Show what is playing on this AirPlay receiver
+Exec=flatpak run dev.geopjr.Turntable
+Icon=audio-speakers-symbolic
+NoDisplay=true
+Categories=AudioVideo;Audio;
